@@ -2,6 +2,8 @@
 
 Notion 风格的 Obsidian 增强套件，把「属性助手」和「斜杠菜单」合并为一个插件。
 
+> 仓库地址：<https://github.com/hshibao01/obnotion>
+
 - **属性助手（Property Studio）**：让笔记顶部的 YAML 属性像 Notion 字段一样编辑。支持文本、数字、选择、多选、状态、日期、人员、文件与媒体、复选框、URL、邮箱、电话、关联、公式、查询引用、按钮、创建时间、最后编辑时间、唯一 ID。
 - **斜杠菜单（Slash Menu）**：编辑器里输入 `/` 调出分组菜单，一键转换标题、列表、待办、折叠列表、引用、提示框、代码块、公式、表格、分割线、目录，或插入链接、图片、文件、日期时间；可从模板目录加载模板，并按页面类型属性全量同步 frontmatter 属性。
 - 设置页按「通用 / 属性助手 / 斜杠菜单」三个标签页区分。
@@ -25,6 +27,16 @@ Notion 风格的 Obsidian 增强套件，把「属性助手」和「斜杠菜单
 ```
 
 3. 重启 Obsidian（或在插件面板里重新加载 obnotion）。
+
+也可以用 git 直接拉（其他 vault / 另一台电脑）：
+
+```bash
+cd <vault>/.agents/plugins
+git clone https://github.com/hshibao01/obnotion.git
+# 以后更新：cd obnotion && git pull
+```
+
+> 这种方式会覆盖 `data.json` 吗？不会——`data.json` 已被 `.gitignore` 忽略，`git pull` 不会动它。
 
 ## 版本文件说明
 
